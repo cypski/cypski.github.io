@@ -57,6 +57,7 @@ export const books: Book[] = [
     author: 'Stanisław Lem',
     finished: false,
     link: 'https://www.goodreads.com/book/show/95558.Solaris',
+  },
   {
     title: 'The Glass Bead Game',
     author: 'Hermann Hesse',
