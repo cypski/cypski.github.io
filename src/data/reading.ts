@@ -53,6 +53,11 @@ export const books: Book[] = [
     link: 'https://www.goodreads.com/book/show/35535299-minds-and-machines',
   },
   {
+    title: 'Solaris',
+    author: 'Stanisław Lem',
+    finished: false,
+    link: 'https://www.goodreads.com/book/show/95558.Solaris',
+  {
     title: 'The Glass Bead Game',
     author: 'Hermann Hesse',
     finished: true,
@@ -85,7 +90,7 @@ export const books: Book[] = [
   {
     title: 'Piranesi',
     author: 'Sussana Clarke',
-    finished: false,
+    finished: true,
     link: 'https://www.goodreads.com/book/show/50202953-piranesi',
   },
   {
@@ -141,6 +146,12 @@ export const books: Book[] = [
     author: 'Albert Camus',
     finished: true,
     link: 'https://www.goodreads.com/book/show/49552.The_Stranger',
+  },
+  {
+    title: 'There Will Come Soft Rains',
+    author: 'Ray Bradbury',
+    finished: true,
+    link: 'https://www.goodreads.com/book/show/2260460',
   },
    {
     title: 'The AI Mirror',
