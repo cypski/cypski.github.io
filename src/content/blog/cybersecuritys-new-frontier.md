@@ -1,10 +1,12 @@
 ---
 title: "At the precipice of cybersecurity’s new frontier"
 description: "Infrastructure resilience amid AI-assisted cyberattack campaigns and concerns over advances in quantum computing"
-pubDate: 2026-12-28
+pubDate: 2026-12-28 (co-authored by Dennis Brownlee)
 tags: ["artificial intelligence", "quantum computing", "cybersecurity"]
 draft: false
 ---
+
+This is a text-only crosspost from Dennis Brownlee's Substack. Click [here](https://substack.com/home/post/p-229980308) to view the original version. 
 
 Imagine living in a house where nearly all your appliances are monitored by an automated maintenance system. A homeowner has the ability to control some of these appliances remotely thanks to an open internet connection. They could preheat their oven to 425 degrees as they are driving home from work with a touch of a button on their smartphone. They could watch their dog through a security camera broadcast live from an app on their tablet. Maybe they sideloaded a program that automatically adjusts the thermostat based on web-sourced weather forecasts. In the consumer retail market, these internet-connected appliances and their remote devices are known as [smart home technology](https://www.pcmag.com/picks/the-best-smart-home-devices), and more broadly as the [internet of things](https://www.ibm.com/think/topics/internet-of-things) (IoT). They are marketed on convenience, efficiency, and comfort. Yet implementing these kinds of technologies at the household level introduces the risk of intrusion. Now, it’s unlikely that a malevolent party finds it in their strategic interest to target a single home. Once you move one step up, however, the risks compound. Take retail — between October 11–12 [700 grocery stores in France](https://abcnews.com/International/unprecedented-cyberattacks-refrigerators-france/story?id=138028066) suffered from a cyberattack when alleged Iran-affiliated hackers raised the temperature parameters of store freezers to high levels, leading to the spoilage and waste of perishable goods overnight. Move one step further and imagine that same concern over an entire country’s infrastructure. The digitalization of critical systems reveals vulnerabilities beyond those faced by any one home or store.
 
